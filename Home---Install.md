@@ -1,12 +1,8 @@
 Install Visual Code, within Visual Code install the platformio and github extensions.
 
-From the github extension clone this repository [repo](https://github.com/sijones/VE.DirectMQTTCANBUS.git) 
+From the github extension clone this repository [repo](https://github.com/sijones/DiyBatteryBMS.git) 
 
-Change branch to testing using the bottom left (may say main not testing)
-![Screenshot 2023-04-09 155143](https://user-images.githubusercontent.com/6588984/230781574-d9114495-863b-4a42-850d-3edbdc259604.png)
-
-Then click on origin/testing to checkout this branch. 
-![Screenshot 2023-04-09 155135](https://user-images.githubusercontent.com/6588984/230781619-0eebf354-9892-47da-ab9b-7c22a3b07880.png)
+Please only use the esp32dev build for production, the M5Stack builds are unstable and are testing only.
 
 Select the device you are going to program esp32dev/m5stack-grey/m5stack-core2 from the environment option (click here):
 
