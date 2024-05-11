@@ -21,4 +21,13 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * Adjustable Charge and Current
 * OTA Updates
 
+Recommended hardware:
+[esp32dev](https://amzn.to/3ypBQsv)
+
+[esp32plus](https://amzn.to/3R43zWv)
+
+[LCD](https://amzn.to/3WDjRJb)
+
+[Victron Smart Shunt](https://amzn.to/3JV64q7)
+
 To install please see the Install wiki page!
