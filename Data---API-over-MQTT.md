@@ -8,9 +8,9 @@ By parsing the JSON string you can be kept up to date in any application that su
 
 To use the data you need to do some calculations. 
 
-Battery voltage is in mV
-Battery Current divide by 10 to get the amps.
-Charge Current and Discharge Current is in mA.
+* Battery voltage is in mV
+* Battery Current divide by 10 to get the amps.
+* Charge Current and Discharge Current is in mA.
 
 Charge Enable is the current state to allow charge or not.
 Discharge Enable is the current state to allow charge or not.
