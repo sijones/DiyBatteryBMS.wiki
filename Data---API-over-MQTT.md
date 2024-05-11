@@ -25,8 +25,8 @@ DIY Battery BMS Subscribes to the "topic" set in the UI with set and the followi
 * ForceCharge
 
 For example sending: 
-DIY-SMARTBMS/set/ChargeEnable with RAW value of OFF will stop charging, the Charge Current will be set to 0. Sending ON will revert the setting.
-DIY-SMARTBMS/set/DischargeEnable with RAW value of OFF will stop discharging, the Discharge Current will be set to 0. Sending ON will revert the setting.
-DIY-SMARTBMS/set/ForceCharge with RAW value of ON will make the Inverter charge from Grid, Sending OFF will revert the setting.
+* DIY-SMARTBMS/set/ChargeEnable with RAW value of OFF will stop charging, the Charge Current will be set to 0. Sending ON will revert the setting.
+* DIY-SMARTBMS/set/DischargeEnable with RAW value of OFF will stop discharging, the Discharge Current will be set to 0. Sending ON will revert the setting.
+* DIY-SMARTBMS/set/ForceCharge with RAW value of ON will make the Inverter charge from Grid, Sending OFF will revert the setting.
 
 See the Home Assistant yaml file for details.
