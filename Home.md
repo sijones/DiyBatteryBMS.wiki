@@ -22,6 +22,7 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * OTA Updates
 
 Recommended hardware:
+
 [esp32dev](https://amzn.to/3ypBQsv)
 
 [esp32plus](https://amzn.to/3R43zWv)
