@@ -4,9 +4,9 @@ From the github extension clone this repository [repo](https://github.com/sijone
 
 Please only use the esp32dev build for production, the M5Stack builds are unstable and are testing only.
 
-Select the device you are going to program esp32dev/m5stack-grey/m5stack-core2 from the environment option (click here):
+Select the device you are going to program esp32dev/esp32plus from the environment option (click here):
+![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/f712d603-b753-4969-b26d-588dc73a33d8)
 
-![Screenshot 2023-04-09 135507](https://user-images.githubusercontent.com/6588984/230782160-fcd7bc5b-7fd2-486e-8c37-88fa676ada50.png)
 Then choose one:
 
 ![Screenshot 2023-04-09 135525](https://user-images.githubusercontent.com/6588984/230782173-1ff3d1ea-d3e8-4363-96fd-76cef6cc95f9.png)
@@ -15,7 +15,7 @@ The 2 tasks are called:
 PlatformIO: Upload([device chosen])
 PlatformIO: Upload Filesystem Image([device chosen])
 
-![Screenshot 2023-04-09 135706](https://user-images.githubusercontent.com/6588984/230782313-52d2e6ff-4400-4630-b608-d1e5f6338898.png)
+![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/86be73ef-9c7e-4189-aff4-5eeacd69c150)
 
 If you've chosen esp32dev and you can't see an option, scroll to the bottom of the task list, click on PlatformIO then all tasks are shown.
 
