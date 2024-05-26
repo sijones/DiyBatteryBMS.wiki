@@ -22,7 +22,7 @@ If you've chosen esp32dev and you can't see an option, scroll to the bottom of t
 
 Once you've done the above, your device should boot and offer an Access Point called DIY-SMARTBMS, join it, then open a web browser and go to: 192.168.4.1, click scan to scan all available networks, choose the SSID (if it's already on the first make sure to click on it and leave the text box to save the setting, enter your Wi-Fi password, fill out the rest of the configuration as you wish.
 
-Reboot and apply, the device should reboot and join your Wi-Fi network, you'll then need to find the IP address if you're using a ESP32 from your router or have the serial monitor connected and the IP address will be shown in the serial data.
+Reboot and apply, the device should reboot and join your Wi-Fi network, it should then be available at http://diy-smartbms.local/ or you'll then need to find the IP address from your router or have the serial monitor connected and the IP address will be shown in the serial data.
 
 Important Web Info: a value is only saved when you leave the box, so making a change and then clicking Reboot and Apply can make it not see the change, make sure you click outside of a textbox to save the data.
 
