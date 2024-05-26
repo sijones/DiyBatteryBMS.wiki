@@ -9,7 +9,8 @@ Select the device you are going to program esp32dev/esp32plus from the environme
 
 Then choose one:
 
-![Screenshot 2023-04-09 135525](https://user-images.githubusercontent.com/6588984/230782173-1ff3d1ea-d3e8-4363-96fd-76cef6cc95f9.png)
+![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/de866441-aaae-4c0f-ad28-8eb7f2819d0d)
+
 Then click on the Terminal menu item then choose Run Task and you need to complete 2 tasks, the first is to flash the firmware, second is to flash the webpage data in to the LittleFS partition.
 The 2 tasks are called: 
 PlatformIO: Upload([device chosen])
