@@ -1,5 +1,7 @@
 The wiring of the Can Bus adapter is using the standard SPI pins.
 
+![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/f47398c3-94b4-434e-b20e-96a6ec08bdab)
+
 This consists of 
 
 * MOSI/SI (ESP32 Pin 23) - Serial Data In to SI Pin on CAN Adapter
