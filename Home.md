@@ -18,7 +18,7 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * MQTT sending of data in JSON format
 * Reduce charge current by SOC
 * Force Charge by Inverter for Off Peak Charging (triggered via MQTT)
-* Adjustable Charge and Current
+* Adjustable Charge Voltage and Current
 * OTA Updates
 
 Recommended hardware:
