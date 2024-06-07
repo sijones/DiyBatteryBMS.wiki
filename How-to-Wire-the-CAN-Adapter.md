@@ -21,5 +21,7 @@ build_flags = -DCORE_DEBUG_LEVEL=4 -DCAN_BUS_CS_PIN=5 -DVEDIRECT_RX=33 -DVEDIREC
 
 INT Pin for esp32dev is 22, for esp32plus it's 13.
 
+![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/c0744eb4-c4fb-4a30-98aa-8eb48685ef59)
+
 The project is being built on and used by ESP32Plus - 
 ![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/48245945-c726-4e87-95de-e628bb16fff3)
