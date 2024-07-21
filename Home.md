@@ -20,6 +20,7 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * Force Charge by Inverter for Off Peak Charging (triggered via MQTT)
 * Adjustable Charge Voltage and Current
 * OTA Updates
+* LCD Display 20x4
 
 Recommended hardware:
 
@@ -31,14 +32,12 @@ Recommended hardware:
 
 [Victron Smart Shunt](https://amzn.to/3JV64q7)
 
+** The above are affiliate links and if you buy it helps support my efforts :) **
+ 
 For detailed installation please see the Install wiki page!
 
 ### Steps for the project
-* Install VS Code
-* Open VS Code and install PlatformIO and Github extension
-* Clone this repo from VS Code and the Github extension
-* Connect your esp32 device to your laptop/PC and follow the Install Software Instructions Page
-* Make sure you followed the install correctly and uploaded the File System Image
+* Follow the install page
 * Follow How to Wire the CAN Bus Adapter Page
 * Follow How to Can to Inverter Connection Page
 * Connect the Victron Device to ESP using the How to Connect to Victron Shunt Page
