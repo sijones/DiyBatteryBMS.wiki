@@ -13,6 +13,8 @@ CAN Adapter requires one extra Pin
 
 The CS Pin is user configurable in the UI, depending on the build device used this Pin is initialised differently. For ESP32Dev the pin used is 2, for the ESP32Plus the Pin is 5.
 
+If using the Waveshare Dual CAN, wire CS1 pin to 3.3v - NOT 5v. This is to make sure the second MCP doesn't try and interfere with the SPI communication due to it being left floating.
+
 The INT Pin is fixed and only changeable by changing the build flags, the build flags is this line in the Platformio.ini file
 esp32dev:
 build_flags = -DCORE_DEBUG_LEVEL=4 -DCAN_BUS_CS_PIN=2 -DVEDIRECT_RX=33 -DVEDIRECT_TX=32 -DONEWIREPIN=12 -DCAN0_INT=22
