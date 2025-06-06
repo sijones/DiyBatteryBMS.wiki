@@ -17,6 +17,7 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * UI for monitoring and configuration changes of all parameters.
 * MQTT sending of data in JSON format
 * Reduce charge current by SOC
+* Smart adjust charge current reducing as full voltage is hit, allowing balancing time
 * Force Charge by Inverter for Off Peak Charging (triggered via MQTT)
 * Adjustable Charge Voltage and Current
 * OTA Updates
