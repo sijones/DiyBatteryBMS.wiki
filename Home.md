@@ -31,9 +31,9 @@ Recommended hardware:
 
 [LCD] (https://www.amazon.co.uk/dp/B07V5K3ZVB)
 
-[Isolated] CAN Bus Adapter (https://www.amazon.co.uk/Coolwell-Isolated-Expansion-Raspberry-SN65HVD230/dp/B0C7VX6G6P)
+Isolated CAN Bus Adapter (https://www.amazon.co.uk/Coolwell-Isolated-Expansion-Raspberry-SN65HVD230/dp/B0C7VX6G6P)
 
-[Non-Isolated Adapter - Does work and cheaper but can be blown if not careful.] (https://www.amazon.co.uk/AZDelivery-MCP2515-Receiver-Development-Compatible/dp/B086TXSFD8/)
+Non-Isolated Adapter - Does work and cheaper but can be blown if not careful. (https://www.amazon.co.uk/AZDelivery-MCP2515-Receiver-Development-Compatible/dp/B086TXSFD8/)
 
 [Victron Smart Shunt] (https://www.amazon.co.uk/Victron-Energy-SmartShunt-Battery-Bluetooth/dp/B0856PHNLX)
 
