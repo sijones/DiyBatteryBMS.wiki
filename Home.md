@@ -25,17 +25,17 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 
 Recommended hardware:
 
-[esp32dev] (https://www.amazon.co.uk/gp/product/B0C9THDPXP/)
+esp32dev (https://www.amazon.co.uk/gp/product/B0C9THDPXP/)
 
-[esp32plus] (https://www.amazon.co.uk/dp/B0BHZ8H6LM)
+esp32plus (https://www.amazon.co.uk/dp/B0BHZ8H6LM)
 
-[LCD] (https://www.amazon.co.uk/dp/B07V5K3ZVB)
+LCD (https://www.amazon.co.uk/dp/B07V5K3ZVB)
 
 Isolated CAN Bus Adapter (https://www.amazon.co.uk/Coolwell-Isolated-Expansion-Raspberry-SN65HVD230/dp/B0C7VX6G6P)
 
 Non-Isolated Adapter - Does work and cheaper but can be blown if not careful. (https://www.amazon.co.uk/AZDelivery-MCP2515-Receiver-Development-Compatible/dp/B086TXSFD8/)
 
-[Victron Smart Shunt] (https://www.amazon.co.uk/Victron-Energy-SmartShunt-Battery-Bluetooth/dp/B0856PHNLX)
+Victron Smart Shunt (https://www.amazon.co.uk/Victron-Energy-SmartShunt-Battery-Bluetooth/dp/B0856PHNLX)
 
 For detailed installation please see the Install wiki page!
 
