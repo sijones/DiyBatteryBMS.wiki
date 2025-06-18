@@ -1,4 +1,4 @@
-The wiring of the Can Bus adapter is using the standard SPI pins, this only applies to the MCP2515 CAN controller builds.
+The wiring of the Can Bus adapter is using the standard SPI pins, this only applies to the MCP2515 CAN controller builds, not the ESPCAN build.
 
 ![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/f47398c3-94b4-434e-b20e-96a6ec08bdab)
 
