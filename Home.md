@@ -29,7 +29,9 @@ esp32dev (https://www.amazon.co.uk/gp/product/B0C9THDPXP/)
 
 esp32plus (https://www.amazon.co.uk/dp/B0BHZ8H6LM)
 
-LCD (https://www.amazon.co.uk/dp/B07V5K3ZVB)
+Lilygo CAN485 (https://www.aliexpress.com/item/1005003624034092.html) - use ESP32-ESPCAN build.
+
+LCD (https://www.amazon.co.uk/dp/B07V5K3ZVB) - not tested with Lilygo CAN485 board
 
 Isolated CAN Bus Adapter (https://www.amazon.co.uk/Coolwell-Isolated-Expansion-Raspberry-SN65HVD230/dp/B0C7VX6G6P)
 
