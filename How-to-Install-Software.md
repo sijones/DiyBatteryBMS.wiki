@@ -41,11 +41,4 @@ Click OK.
 Click the 3 dots to navigate to the release zip with the bin files in, then choose each one, tick the box on left and enter the numbers on right as shown.
 Make sure the correct serial port is selected.
 Click Start.
-Once flashed, it may not reboot so pull the power and plug back in.
-Connect to the DIY-BATTERYBMS Access Point - look on your laptop for the Wifi connection
-From a browser enter http://192.168.4.1/update
-![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/47c4e56e-13c8-4c94-abad-b49da2982afa)
-
-Choose the box filesystem and then browse to the folder again and choose littlefs.bin
-Once flashed it will be rebooted and you'll be able to go to http://192.168.4.1 and connect it to your wifi network and continue the setup.
 
