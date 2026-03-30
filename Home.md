@@ -22,6 +22,8 @@ Currently a fake Battery Temperature is sent, this will be changed in the future
 * Adjustable Charge Voltage and Current
 * OTA Updates
 * LCD Display 20x4
+* FAN PWM control by inverter temperature input from Smart shunt or MQTT
+* Battery temperature protection by input over MQTT 
 
 Recommended hardware:
 
