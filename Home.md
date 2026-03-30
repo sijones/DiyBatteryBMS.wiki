@@ -10,8 +10,8 @@ The DIY Battery BMS has the following features:
 * Send Charge Current
 * Send Battery Voltage
 * Send Battery Current
+* Send Battery Temperature - needs to be configured from Shunt or MQTT
 * Battery charge request flags
-Currently a fake Battery Temperature is sent, this will be changed in the future.
 
 ### Features
 * UI for monitoring and configuration changes of all parameters.
