@@ -18,6 +18,7 @@ The DIY Battery BMS has the following features:
 * MQTT sending of data in JSON format
 * Reduce charge current by SOC
 * Smart adjust charge current reducing as full voltage is hit, allowing balancing time
+* SOC Reset: 99% SOC sent to Inverter when the charged voltage isn't hit but Smart Shunt sends 100%
 * Force Charge by Inverter for Off Peak Charging (triggered via MQTT)
 * Adjustable Charge Voltage and Current
 * OTA Updates
