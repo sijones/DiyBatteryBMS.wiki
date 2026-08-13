@@ -33,4 +33,10 @@
 - **VEDIRECT_RX**: 21
 - **VEDIRECT_TX**: 20
 
+### esp32s3-ESPCAN Environment (Built-in CAN - Waveshare ESP32-S3-CAN-RS485)
+Forum User reported:
+- **CAN_TX_PIN**: 16
+- **CAN_RX_PIN**: 15
+- **CAN_EN_PIN**: 10
+
 **Note**: These PINs can be configured through the web interface after flashing. The forbidden GPIO lists for each environment prevent selection of pins that should not be used.
