@@ -1,11 +1,20 @@
-There are 2 ways to flash the software, the first is using Visual Studio Code, the second is using the ESP Flash Tool.
+The easiest way is the web flasher. You can also use Visual Studio Code or the ESP Flash Tool.
+
+**Updating from 2.x to 3.0 has to be done once over USB.** Your settings are kept, as long as you do not erase the flash. After that, updates can be done from the device's Firmware page.
+
+### Web Flasher (easiest)
+
+1. Open https://diy.power-pilot.uk in Chrome, Edge or Opera on a computer.
+2. Plug the board in by USB and click Connect.
+3. Choose your board. Builds that will not work on it are greyed out.
+4. Flash it, then enter your Wi-Fi details when asked.
 
 ### VS Code Install
 Install Visual Code, within Visual Code install the platformio and github extensions.
 
 From the github extension clone this repository [repo](https://github.com/sijones/DiyBatteryBMS.git) 
 
-Select the device you are going to program esp32dev/esp32plus from the environment option (click here):
+Select the build that matches your board, flash size and PSRAM, such as esp32dev-4mb, from the environment option (click here):
 ![image](https://github.com/sijones/DiyBatteryBMS/assets/6588984/f712d603-b753-4969-b26d-588dc73a33d8)
 
 Then choose one:
@@ -20,9 +29,9 @@ PlatformIO: Upload([device chosen])
 
 If you've chosen esp32dev and you can't see an option, scroll to the bottom of the task list, click on PlatformIO then all tasks are shown.
 
-Once you've done the above, your device should boot and offer an Access Point called DIY-BATTERYBMS, join it, then open a web browser and go to: 192.168.4.1, click scan to scan all available networks, choose the SSID (if it's already on the first make sure to click on it and leave the text box to save the setting, enter your Wi-Fi password, fill out the rest of the configuration as you wish.
+Once you've done the above, your device should boot and offer an Access Point called diy-battery-bms, join it, then open a web browser and go to: 192.168.4.1, click scan to scan all available networks, choose the SSID (if it's already on the first make sure to click on it and leave the text box to save the setting, enter your Wi-Fi password, fill out the rest of the configuration as you wish.
 
-Reboot and apply, the device should reboot and join your Wi-Fi network, it should then be available at http://diy-batterybms.local/ or you'll then need to find the IP address from your router or have the serial monitor connected and the IP address will be shown in the serial data.
+Reboot and apply, the device should reboot and join your Wi-Fi network, it should then be available at http://diy-battery-bms.local/ or you'll then need to find the IP address from your router or have the serial monitor connected and the IP address will be shown in the serial data.
 
 Important Web Info: a value is only saved when you leave the box, so making a change and then clicking Reboot and Apply can make it not see the change, make sure you click outside of a textbox to save the data.
 

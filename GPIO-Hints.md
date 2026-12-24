@@ -1,42 +1,39 @@
 ## Recommended PIN Configuration
 
-### esp32dev Environment
+Set these in the web interface after flashing. Each build refuses pins that its board cannot use.
+
+VEDIRECT_TX is optional: nothing is sent to the shunt, so leave it blank to keep the pin free. The MCP2515's INT pin is not used and does not need wiring.
+
+### esp32dev builds (MCP2515)
 - **CAN_BUS_CS_PIN**: 2
-- **CAN0_INT**: 22
 - **VEDIRECT_RX**: 33
-- **VEDIRECT_TX**: 32
 
-### esp32plus Environment
+### esp32plus builds (MCP2515)
 - **CAN_BUS_CS_PIN**: 5
-- **CAN0_INT**: 13
 - **VEDIRECT_RX**: 33
-- **VEDIRECT_TX**: 32
 
-### esp32-ESPCAN Environment (Built-in CAN)
+### esp32-ESPCAN builds (built-in CAN)
 - **CAN_TX_PIN**: 27
 - **CAN_RX_PIN**: 26
 - **CAN_EN_PIN**: 23
 - **VEDIRECT_RX**: 33
-- **VEDIRECT_TX**: 32
 
-### esp32s3-ESPCAN Environment (Built-in CAN)
-- **CAN_TX_PIN**: 27
-- **CAN_RX_PIN**: 26
-- **CAN_EN_PIN**: 23
-- **VEDIRECT_RX**: 33
-- **VEDIRECT_TX**: 32
+### esp32s3-ESPCAN and esp32s3-MCP builds
+Boards differ, so use the pins your board brings out for these. **Do not use the classic ESP32 pins above.** On an ESP32-S3 avoid:
+- **0, 46, 47, 48**: refused by these builds
+- **22 to 25**: do not exist
+- **26 to 32**: used by the flash chip
+- **33 to 37**: used by the PSRAM on the `-psram` builds
+- **19, 20**: the USB port
 
-### esp32c3-ESPCAN Environment (Built-in CAN)
-- **CAN_TX_PIN**: 6
-- **CAN_RX_PIN**: 7
-- **CAN_EN_PIN**: 5
-- **VEDIRECT_RX**: 21
-- **VEDIRECT_TX**: 20
+Leave **CAN_EN_PIN** blank if your CAN transceiver has no enable pin.
 
-### esp32s3-ESPCAN Environment (Built-in CAN - Waveshare ESP32-S3-CAN-RS485)
-Forum User reported:
+### esp32s3-ESPCAN-waveshare (Waveshare ESP32-S3-CAN-RS485)
+Already set in this build:
 - **CAN_TX_PIN**: 15
 - **CAN_RX_PIN**: 16
-- **CAN_EN_PIN**: 10
+- **CAN_EN_PIN**: blank
+- **VEDIRECT_RX**: 1
 
-**Note**: These PINs can be configured through the web interface after flashing. The forbidden GPIO lists for each environment prevent selection of pins that should not be used.
+### ESP32-C3
+No longer supported. The last build for it is 3.0.0-BETA8.

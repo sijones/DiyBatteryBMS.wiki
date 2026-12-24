@@ -2,12 +2,12 @@ Please make sure to know that your Victron device is outputting 3.3v logic level
 
 The ESP devices cannot accept 5v on the pins, so if your device outputs higher than 3.3v you may destroy your device.
 
-Only the TX and Ground pins from the Victron Smart Shunt need to be connected, the RX on the Victron device can be left, but please note you have to specify a Pin for TX and RX in the software.
+Only the TX and Ground pins from the Victron Smart Shunt need to be connected, the RX on the Victron device can be left.
 
-In the software RX is from the TX of the Victron, and TX goes to RX on the Victron.
+In the software, RX is the pin wired to the TX of the Victron. The TX pin is optional, so leave it blank.
 
-The defaults for each board (platform) can be different, for the ESP32 the serial port is RX=33 and TX=32, for the ESP32-S3-DEVKITC-1 Pin RX=47 and TX=48.
+Most builds have no default, so set the RX pin on the Settings page. 33 suits most classic ESP32 boards. See [GPIO Hints](GPIO-Hints) for the ESP32-S3.
 
-Once running the Serial port pins are user changeable in the GUI. 
+The shunt can also be read over Bluetooth, on builds with PSRAM, or from MQTT topics. Choose it under Settings, Victron Configuration.
 
 ![20220806_205931](https://github.com/sijones/DiyBatteryBMS/assets/6588984/caee2b99-e22f-4c6c-8b12-33945b41c580)

@@ -3,9 +3,9 @@ Welcome to the DiyBatteryBMS wiki!
 The DIY Battery BMS has the following features:
 
 ### Victron Support
-* Receive data from a Victron Smart Shunt (different models supported) in the Victron Text Protocol
+* Receive data from a Victron Smart Shunt (different models supported) over VE.Direct, Bluetooth (builds with PSRAM) or MQTT topics, with an optional fallback source
 
-### CAN Bus (Pylontech Protocol)
+### CAN Bus (Pylontech 1.2 and 1.3, SMA, Victron and Growatt protocols)
 * Send Charge Voltage 
 * Send Charge Current
 * Send Battery Voltage
@@ -20,14 +20,21 @@ The DIY Battery BMS has the following features:
 * Smart adjust charge current reducing as full voltage is hit, allowing balancing time
 * SOC Reset: 99% SOC sent to Inverter when the charged voltage isn't hit but Smart Shunt sends 100%
 * SOC recharge, hold off recharging until under the SOC restart limit.
-* Force Charge by Inverter for Off Peak Charging (triggered via MQTT)
+* Force Charge by Inverter for Off Peak Charging (from the web page, a schedule or MQTT)
+* Repeating charge schedule
+* Home Assistant MQTT Discovery, no YAML needed
+* Fallback hotspot when the saved Wi-Fi cannot be reached (after 3.0.0-BETA14)
 * Adjustable Charge Voltage and Current
 * OTA Updates
 * LCD Display 20x4
 * FAN PWM control by inverter temperature input from Smart shunt or MQTT
 * Battery temperature protection by input over MQTT 
 
+**It does not monitor individual cells.** Your battery still needs its own cell-level BMS or protection.
+
 Recommended hardware:
+
+If buying new, choose an ESP32-S3 board with 8MB or 16MB flash and 8MB PSRAM.
 
 esp32dev (https://www.amazon.co.uk/gp/product/B0C9THDPXP/)
 
@@ -51,6 +58,6 @@ For detailed installation please see the Install wiki page!
 * Follow How to Can to Inverter Connection Page
 * Connect the Victron Device to ESP using the How to Connect to Victron Shunt Page
 * Power up your ESP Device
-* Connect to the Access Point it creates and configure it to connect to your network - http://diy-batterybms.local or http://192.168.4.1
-* Connect again http://diy-batterybms.local, configure the options as per your setup, go through each page - BMS / Settings.
+* Connect to the Access Point it creates and configure it to connect to your network - http://diy-battery-bms.local or http://192.168.4.1
+* Connect again http://diy-battery-bms.local, configure the options as per your setup, go through each page - BMS / Settings.
 * Get a beer, your done :)
